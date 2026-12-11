@@ -24,7 +24,7 @@
     "launch-check": "node scripts/launch-check.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
     "astro": "^7.4.13"
   },
   "devDependencies": {
